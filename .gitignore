@@ -30,7 +30,7 @@ htmlcov/
 *.json
 !data/sample_ethereum_transactions.json
 !railway.json
-
+git status
 # Sistema operativo
 .DS_Store
 Thumbs.db
