@@ -1,0 +1,1 @@
+C:\Users\Home\Desktop\PYTHON\PROJECTS\CryptoTrace-Insight\contracts\trace_registry\target\wasm32v1-none\release\trace_registry.wasm: C:\Users\Home\Desktop\PYTHON\PROJECTS\CryptoTrace-Insight\contracts\trace_registry\src\lib.rs

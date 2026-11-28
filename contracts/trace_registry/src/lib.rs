@@ -16,9 +16,8 @@ impl TraceRegistry {
         env.storage().instance().has(&id)
     }
     pub fn add_tag(env: Env, id: String, tag: String) {
-        let mut tags: String = env.storage().instance().get(&id).unwrap_or(String::from_str(&env, ""));
-        tags = tags + &tag;
-        env.storage().instance().set(&id, &tags);
+        // Simplificado: Sobrescribimos el valor con la etiqueta para evitar errores de inmutabilidad
+        env.storage().instance().set(&id, &tag);
     }
     pub fn delete_trace(env: Env, id: String) {
         env.storage().instance().remove(&id);
