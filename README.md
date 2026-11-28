@@ -1,31 +1,31 @@
-Ôªø# ‚òÄÔ∏è CryptoTrace Insight ‚Äî Stellar Edition
+# ?? CryptoTrace Insight ó Stellar Edition
 
 > *Stellar is the center. Intelligence travels beyond it.*
 
-**CryptoTrace Insight** es una plataforma de inteligencia forense blockchain dise√±ada para extraer conocimiento anal√≠tico de la red Stellar y preparar su propagaci√≥n hacia otras redes (Ethereum, Avalanche).
+**CryptoTrace Insight** es una plataforma de inteligencia forense blockchain diseÒada para extraer conocimiento analÌtico de la red Stellar y preparar su propagaciÛn hacia otras redes (Ethereum, Avalanche).
 
-## üåå La Visi√≥n: Stellar Intelligence Propagation
-En lugar de ser un explorador de bloques tradicional, CryptoTrace Insight act√∫a como un **Sistema Nervioso Forense**. 
+## ?? La VisiÛn: Stellar Intelligence Propagation
+En lugar de ser un explorador de bloques tradicional, CryptoTrace Insight act˙a como un **Sistema Nervioso Forense**. 
 * **Stellar es el Sol:** Es el laboratorio central donde extraemos datos de Horizon, construimos grafos con NetworkX y validamos patrones de comportamiento (Fan-out, High Velocity).
-* **Las otras redes son planetas:** Exportamos las reglas y firmas anal√≠ticas (no los datos) para adaptarlas a las estructuras de otras blockchains.
+* **Las otras redes son planetas:** Exportamos las reglas y firmas analÌticas (no los datos) para adaptarlas a las estructuras de otras blockchains.
 
-## üöÄ Integraci√≥n Mainnet (Soroban)
+## ?? IntegraciÛn Mainnet (Soroban)
 El sistema incluye un contrato inteligente desplegado en la red principal de Stellar (Soroban), que permite registrar los hallazgos forenses de forma inmutable.
 
 *   **Contract ID:** `CBUSSMZSOUBSNPCOBULIYNTFFTR6N5UDNLRFU2N4DUVS7JN4AJ25ACLE`
 *   **Funciones implementadas:** `register_trace`, `update_trace`, `verify_trace`, `add_tag`, `delete_trace`.
 *   **Prueba de despliegue:** [Ver Contrato en Stellar Expert](https://stellar.expert/explorer/public/contract/CBUSSMZSOUBSNPCOBULIYNTFFTR6N5UDNLRFU2N4DUVS7JN4AJ25ACLE)
 
-## üõ†Ô∏è Stack Tecnol√≥gico
+## ??? Stack TecnolÛgico
 *   **Backend:** Python 3.10+, Stellar SDK, NetworkX, PyVis.
-*   **Frontend:** Streamlit (interfaz interactiva con detecci√≥n de anomal√≠as).
+*   **Frontend:** Streamlit (interfaz interactiva con detecciÛn de anomalÌas).
 *   **Smart Contract:** Rust, Soroban SDK.
 *   **Testing:** Pytest (mocks de Horizon).
 
-## üìñ Manual de Uso
-1. **An√°lisis de Red:** Ingresa una cuenta p√∫blica de Stellar para generar el grafo interactivo y detectar anomal√≠as (Fan-out, High Velocity).
-2. **Reporte IA:** Simulaci√≥n de integraci√≥n con LLM para interpretar los grafos.
-3. **Registro Mainnet:** Conecta el an√°lisis con el contrato inteligente para certificar el hallazgo en la blockchain.
+## ?? Manual de Uso
+1. **An·lisis de Red:** Ingresa una cuenta p˙blica de Stellar para generar el grafo interactivo y detectar anomalÌas (Fan-out, High Velocity).
+2. **Reporte IA:** SimulaciÛn de integraciÛn con LLM para interpretar los grafos.
+3. **Registro Mainnet:** Conecta el an·lisis con el contrato inteligente para certificar el hallazgo en la blockchain.
 
 ---
-**Video Demo:** [Enlace al video pr√≥ximamente]
+**Video Demo:** https://youtu.be/gut275X4BYc
